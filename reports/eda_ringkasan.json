@@ -1,0 +1,274 @@
+{
+ "artefak_city_2015": {
+  "kamar_malam_jul2015": 956,
+  "kamar_malam_jul2016": 6520,
+  "lead_median_jul2015": 257.0,
+  "batal_jul2015_pct": 67.4
+ },
+ "reservasi": 114701,
+ "batal_total_pct": 36.6,
+ "periode": [
+  "2015-07-01",
+  "2017-08-31"
+ ],
+ "batal_hotel_pct": {
+  "City Hotel": 41.2,
+  "Resort Hotel": 28.0
+ },
+ "nilai_batal_pct": {
+  "City Hotel": 42.7,
+  "Resort Hotel": 33.5
+ },
+ "puncak_adr_bulan": {
+  "City Hotel": "Agu",
+  "Resort Hotel": "Agu"
+ },
+ "adr_idx_bulan": {
+  "City Hotel": {
+   "Jan": 0.8,
+   "Feb": 0.82,
+   "Mar": 0.84,
+   "Apr": 1.04,
+   "Mei": 1.13,
+   "Jun": 1.11,
+   "Jul": 1.11,
+   "Agu": 1.17,
+   "Sep": 1.07,
+   "Okt": 0.97,
+   "Nov": 0.83,
+   "Des": 0.84
+  },
+  "Resort Hotel": {
+   "Jan": 0.63,
+   "Feb": 0.6,
+   "Mar": 0.63,
+   "Apr": 0.85,
+   "Mei": 0.84,
+   "Jun": 1.13,
+   "Jul": 1.69,
+   "Agu": 2.07,
+   "Sep": 1.05,
+   "Okt": 0.73,
+   "Nov": 0.57,
+   "Des": 0.75
+  }
+ },
+ "okup_bulan_pct": {
+  "City Hotel": {
+   "Jan": 47,
+   "Feb": 66,
+   "Mar": 86,
+   "Apr": 90,
+   "Mei": 92,
+   "Jun": 90,
+   "Jul": 95,
+   "Agu": 97,
+   "Sep": 87,
+   "Okt": 85,
+   "Nov": 59,
+   "Des": 48
+  },
+  "Resort Hotel": {
+   "Jan": 45,
+   "Feb": 63,
+   "Mar": 82,
+   "Apr": 86,
+   "Mei": 94,
+   "Jun": 96,
+   "Jul": 97,
+   "Agu": 99,
+   "Sep": 98,
+   "Okt": 89,
+   "Nov": 66,
+   "Des": 51
+  }
+ },
+ "uplift_hari_pct": {
+  "City Hotel": {
+   "Senin": -0.3,
+   "Selasa": -0.3,
+   "Rabu": -0.1,
+   "Kamis": 0.6,
+   "Jumat": 1.1,
+   "Sabtu": 1.1,
+   "Minggu": -0.4
+  },
+  "Resort Hotel": {
+   "Senin": -0.4,
+   "Selasa": -0.9,
+   "Rabu": -0.4,
+   "Kamis": 1.7,
+   "Jumat": 4.6,
+   "Sabtu": 4.2,
+   "Minggu": 1.7
+  }
+ },
+ "okup_hari_pct": {
+  "City Hotel": {
+   "Senin": 77,
+   "Selasa": 77,
+   "Rabu": 78,
+   "Kamis": 78,
+   "Jumat": 81,
+   "Sabtu": 82,
+   "Minggu": 74
+  },
+  "Resort Hotel": {
+   "Senin": 78,
+   "Selasa": 79,
+   "Rabu": 80,
+   "Kamis": 81,
+   "Jumat": 82,
+   "Sabtu": 86,
+   "Minggu": 76
+  }
+ },
+ "batal_leadtime_pct": {
+  "City Hotel": {
+   "0-7": 12.1,
+   "8-30": 30.9,
+   "31-90": 40.0,
+   "91-180": 47.4,
+   "181-365": 60.1,
+   ">365": 71.1
+  },
+  "Resort Hotel": {
+   "0-7": 6.6,
+   "8-30": 22.1,
+   "31-90": 32.7,
+   "91-180": 37.6,
+   "181-365": 41.4,
+   ">365": 46.9
+  }
+ },
+ "segmen": [
+  {
+   "market_segment": "Online TA",
+   "reservasi": 55373,
+   "batal_pct": 36.9,
+   "adr": 118.4,
+   "malam": 3.6
+  },
+  {
+   "market_segment": "Offline TA/TO",
+   "reservasi": 23365,
+   "batal_pct": 34.1,
+   "adr": 88.1,
+   "malam": 4.0
+  },
+  {
+   "market_segment": "Groups",
+   "reservasi": 17721,
+   "batal_pct": 59.8,
+   "adr": 82.3,
+   "malam": 3.1
+  },
+  {
+   "market_segment": "Direct",
+   "reservasi": 12184,
+   "batal_pct": 15.5,
+   "adr": 118.3,
+   "malam": 3.2
+  },
+  {
+   "market_segment": "Corporate",
+   "reservasi": 5150,
+   "batal_pct": 18.8,
+   "adr": 70.5,
+   "malam": 2.1
+  },
+  {
+   "market_segment": "Complementary",
+   "reservasi": 677,
+   "batal_pct": 12.6,
+   "adr": 34.0,
+   "malam": 1.7
+  },
+  {
+   "market_segment": "Aviation",
+   "reservasi": 231,
+   "batal_pct": 22.1,
+   "adr": 102.7,
+   "malam": 3.7
+  }
+ ],
+ "deposit": [
+  {
+   "deposit_type": "No Deposit",
+   "reservasi": 100737,
+   "batal_pct": 28.1
+  },
+  {
+   "deposit_type": "Non Refund",
+   "reservasi": 13802,
+   "batal_pct": 99.3
+  },
+  {
+   "deposit_type": "Refundable",
+   "reservasi": 162,
+   "batal_pct": 22.2
+  }
+ ],
+ "negara_top": [
+  {
+   "country": "PRT",
+   "reservasi": 45106,
+   "batal_pct": 56.5,
+   "porsi_pct": 39.3
+  },
+  {
+   "country": "GBR",
+   "reservasi": 12081,
+   "batal_pct": 20.3,
+   "porsi_pct": 10.5
+  },
+  {
+   "country": "FRA",
+   "reservasi": 10249,
+   "batal_pct": 18.8,
+   "porsi_pct": 8.9
+  },
+  {
+   "country": "ESP",
+   "reservasi": 8191,
+   "batal_pct": 26.1,
+   "porsi_pct": 7.1
+  },
+  {
+   "country": "DEU",
+   "reservasi": 7212,
+   "batal_pct": 16.9,
+   "porsi_pct": 6.3
+  },
+  {
+   "country": "ITA",
+   "reservasi": 3512,
+   "batal_pct": 34.6,
+   "porsi_pct": 3.1
+  },
+  {
+   "country": "IRL",
+   "reservasi": 3370,
+   "batal_pct": 24.7,
+   "porsi_pct": 2.9
+  },
+  {
+   "country": "BEL",
+   "reservasi": 2320,
+   "batal_pct": 20.4,
+   "porsi_pct": 2.0
+  },
+  {
+   "country": "BRA",
+   "reservasi": 2203,
+   "batal_pct": 37.6,
+   "porsi_pct": 1.9
+  },
+  {
+   "country": "NLD",
+   "reservasi": 2088,
+   "batal_pct": 18.5,
+   "porsi_pct": 1.8
+  }
+ ]
+}

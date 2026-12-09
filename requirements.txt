@@ -1,0 +1,8 @@
+# diuji dengan Python 3.12: pandas 3.0, numpy 2.5, matplotlib 3.11, scikit-learn 1.9, statsmodels 0.15, scipy 1.18
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+statsmodels>=0.14
+scipy>=1.11
+jupyterlab>=4.0

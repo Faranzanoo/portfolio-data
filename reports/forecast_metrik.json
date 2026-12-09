@@ -1,0 +1,88 @@
+{
+ "minggu": 101,
+ "lipatan": 10,
+ "skor": {
+  "City Hotel": {
+   "Naif": {
+    "MAE": 129.6,
+    "MAPE %": 13.0,
+    "sMAPE %": 11.9,
+    "bias": -31.7
+   },
+   "ETS tren teredam": {
+    "MAE": 166.5,
+    "MAPE %": 16.5,
+    "sMAPE %": 16.2,
+    "bias": 22.3
+   },
+   "Fourier + tren": {
+    "MAE": 168.5,
+    "MAPE %": 14.4,
+    "sMAPE %": 13.9,
+    "bias": -68.7
+   },
+   "Musiman naif + level": {
+    "MAE": 186.0,
+    "MAPE %": 15.6,
+    "sMAPE %": 16.8,
+    "bias": -6.8
+   },
+   "Musiman naif": {
+    "MAE": 228.5,
+    "MAPE %": 20.3,
+    "sMAPE %": 25.5,
+    "bias": 228.5
+   }
+  },
+  "Resort Hotel": {
+   "Naif": {
+    "MAE": 81.6,
+    "MAPE %": 9.7,
+    "sMAPE %": 9.1,
+    "bias": -15.1
+   },
+   "ETS tren teredam": {
+    "MAE": 104.6,
+    "MAPE %": 12.5,
+    "sMAPE %": 11.8,
+    "bias": 1.0
+   },
+   "Fourier + tren": {
+    "MAE": 120.0,
+    "MAPE %": 12.5,
+    "sMAPE %": 12.6,
+    "bias": -15.1
+   },
+   "Musiman naif": {
+    "MAE": 125.4,
+    "MAPE %": 13.9,
+    "sMAPE %": 16.3,
+    "bias": 97.4
+   },
+   "Musiman naif + level": {
+    "MAE": 134.9,
+    "MAPE %": 14.7,
+    "sMAPE %": 14.8,
+    "bias": -29.6
+   }
+  }
+ },
+ "ramalan": {
+  "City Hotel": {
+   "model": "Naif",
+   "mae": 129.6,
+   "selang80": [
+    -227,
+    86
+   ]
+  },
+  "Resort Hotel": {
+   "model": "Naif",
+   "mae": 81.6,
+   "selang80": [
+    -135,
+    67
+   ]
+  }
+ }
+}
