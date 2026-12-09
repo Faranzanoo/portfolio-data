@@ -1,4 +1,4 @@
-# Hotel Analytics: dari aplikasi pemesanan ke keputusan bisnis
+# Hotel Analytics: dari data pemesanan ke keputusan bisnis
 
 Proyek di domain perhotelan dengan dua bagian: **analisis data** yang menjawab pertanyaan bisnis (risiko pembatalan, pola musim dan hari, peramalan permintaan) dan **aplikasi web** pemesanan hotel (PHP + MySQL, [repositori terpisah](https://github.com/Faranzanoo/hotel)). Dataset publik yang sama dipakai di keduanya: analisis memakai data aslinya, sedangkan aplikasi memakai sampel hasil ETL sebagai data demo. Bagian analisis memakai dataset publik **Hotel Booking Demand** (dua hotel di Portugal, 114.701 reservasi setelah pembersihan, kedatangan Juli 2015 sampai Agustus 2017).
 
@@ -71,4 +71,6 @@ Aplikasi demo hotel (repositori terpisah) memakai kenaikan harga weekend 20% unt
 
 ## Sumber data dan lisensi
 
-Antonio, N., de Almeida, A., & Nunes, L. (2019). *Hotel booking demand datasets.* Data in Brief, 22, 41-49. https://doi.org/10.1016/j.dib.2018.11.126 (lisensi **CC BY 4.0**). Data dimodifikasi sebagaimana dijelaskan di atas. Kode di repositori ini bebas dipakai dengan menyebut sumber. Chart.js (MIT) disertakan di `dashboard/`.
+Antonio, N., de Almeida, A., & Nunes, L. (2019). *Hotel booking demand datasets.* Data in Brief, 22, 41-49. https://doi.org/10.1016/j.dib.2018.11.126 (lisensi **CC BY 4.0**). Data dimodifikasi sebagaimana dijelaskan di atas. Chart.js (MIT) disertakan di `dashboard/`.
+
+© 2026 Titan Faranzano. Kode dan notebook dalam repositori ini dilisensikan di bawah [MIT License](LICENSE). Dataset Hotel Booking Demand © Antonio, de Almeida & Nunes (2019), CC BY 4.0, dan tidak disertakan di repositori ini. Chart.js © kontributor Chart.js (MIT).
