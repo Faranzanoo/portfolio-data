@@ -6,7 +6,7 @@ Dibuat oleh **Titan Faranzano**.
 
 > **Seluruh temuan berasal dari dataset asli**, bukan dari data aplikasi (tanggal digeser, nama tamu fiktif, sebagian transaksi sintetis).
 
-**Dashboard interaktif:** `dashboard/index.html` (bisa dibuka langsung, atau lewat GitHub Pages). **ERD:** `docs/erd.md`.
+**Dashboard interaktif:** `dashboard/index.html` [Dashboard interaktif](https://faranzanoo.github.io/portfolio-data/dashboard/). **ERD:** `docs/erd.md`.
 
 ## Temuan utama
 
